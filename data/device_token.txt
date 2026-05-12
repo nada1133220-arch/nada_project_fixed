@@ -1,0 +1,2 @@
+device_id=DEVICE001
+token=AARTp3hylNilWEhJXeaBIzoQi8MqgY1C

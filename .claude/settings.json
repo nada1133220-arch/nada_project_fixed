@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(python -m compileall -q ui api database utils security)"
+    ]
+  }
+}

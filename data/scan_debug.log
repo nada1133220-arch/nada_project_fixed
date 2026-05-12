@@ -1,0 +1,32 @@
+register-card uid=2186D906 device=SECRETARY role=SECRETARY
+register-card uid=2186D906 device=SECRETARY role=SECRETARY
+register-card uid=80831655 device=SECRETARY role=SECRETARY
+register-card uid=80831655 device=SECRETARY role=SECRETARY
+register-card uid=2186D906 device=SECRETARY role=SECRETARY
+uid=80831655 device=AfPUUlRgZUVuIXFusvc7WWeQvQvsF317 token=TGIj2ss4Y335VjIaBKWY44oCDijC2T2u role=HALL
+  REJECTED: got=TGIj2ss4Y335VjIaBKWY44oCDijC2T2u db=NO DEVICE
+uid=2186D906 device=AfPUUlRgZUVuIXFusvc7WWeQvQvsF317 token=TGIj2ss4Y335VjIaBKWY44oCDijC2T2u role=HALL
+  REJECTED: got=TGIj2ss4Y335VjIaBKWY44oCDijC2T2u db=NO DEVICE
+uid=2186D906 device=AfPUUlRgZUVuIXFusvc7WWeQvQvsF317 token=TGIj2ss4Y335VjIaBKWY44oCDijC2T2u role=HALL
+  REJECTED: got=TGIj2ss4Y335VjIaBKWY44oCDijC2T2u db=NO DEVICE
+register-card uid=2186D906 device=SECRETARY role=SECRETARY
+register-card uid=80831655 device=SECRETARY role=SECRETARY
+register-card uid=80831655 device=SECRETARY role=SECRETARY
+register-card uid=2186D906 device=SECRETARY role=SECRETARY
+register-card uid=2186D906 device=SECRETARY role=SECRETARY
+register-card uid=80831655 device=SECRETARY role=SECRETARY
+register-card uid=2186D906 device=SECRETARY role=SECRETARY
+register-card uid=80831655 device=SECRETARY role=SECRETARY
+uid=80831655 device=DEVICE001 token=FXaDz7bb340z56qdJvkveA5m9ElkXpv5 role=HALL
+uid=80831655 device=DEVICE001 token=FXaDz7bb340z56qdJvkveA5m9ElkXpv5 role=HALL
+register-card uid=80831655 device=SECRETARY role=SECRETARY
+[2026-05-12 16:16:05] [INFO] [scanner.scan] uid=80831655 device=DEVICE001 role=HALL
+[2026-05-12 16:16:05] [INFO] [scanner.scan] process_doctor_scan: doctor_id=1 device={'id': 1, 'hall_id': 1, 'device_id': 'DEVICE001'}
+[2026-05-12 16:16:28] [INFO] [scanner.scan] uid=2186D906 device=DEVICE001 role=HALL
+[2026-05-12 16:19:16] [INFO] [scanner.scan] uid=80831655 device=DEVICE001 role=HALL
+[2026-05-12 16:19:16] [INFO] [scanner.scan] process_doctor_scan: doctor_id=1 device={'id': 1, 'hall_id': 1, 'device_id': 'DEVICE001'}
+[2026-05-12 17:47:09] [INFO] [scanner.scan] register-card uid=2909DA06 device=SECRETARY role=SECRETARY
+[2026-05-12 17:47:10] [INFO] [scanner.scan] register-card uid=2117DA06 device=SECRETARY role=SECRETARY
+[2026-05-12 17:47:11] [INFO] [scanner.scan] register-card uid=2909DA06 device=SECRETARY role=SECRETARY
+[2026-05-12 17:47:31] [INFO] [scanner.scan] register-card uid=2909DA06 device=SECRETARY role=SECRETARY
+[2026-05-12 17:47:32] [INFO] [scanner.scan] register-card uid=2117DA06 device=SECRETARY role=SECRETARY
